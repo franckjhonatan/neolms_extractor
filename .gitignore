@@ -1,0 +1,31 @@
+# Binaries
+neolms_extractor
+*.exe
+
+# Dependencies
+vendor/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Config with secrets
+.neolms_extractor.yaml
+
+# Output files
+*.csv
+output/
+
+# Test coverage
+coverage.out
+coverage.html
+
+# Build artifacts
+dist/

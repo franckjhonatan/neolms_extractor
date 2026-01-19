@@ -1,0 +1,14 @@
+# NeoLMS Extractor Configuration
+# Copy this file to ~/.neolms_extractor.yaml or .neolms_extractor.yaml
+
+# URL base de tu instancia de NeoLMS
+url: "https://tu-institucion.neolms.com"
+
+# Token de autenticación (obtener desde NeoLMS > Account > Settings > New Access Token)
+token: "your-api-token-here"
+
+# Formato de salida por defecto: json, csv, table
+output: "json"
+
+# Modo verbose para debugging
+verbose: false
