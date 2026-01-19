@@ -8,7 +8,7 @@ import (
 	"net/url"
 	"time"
 
-	"github.com/franck/neolms_extractor/internal/models"
+	"github.com/franckjhonatan/neolms_extractor/internal/models"
 )
 
 // Client representa el cliente HTTP para NeoLMS

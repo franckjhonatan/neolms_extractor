@@ -1,7 +1,7 @@
 package main
 
 import (
-	"github.com/franck/neolms_extractor/cmd"
+	"github.com/franckjhonatan/neolms_extractor/cmd"
 )
 
 func main() {

@@ -1,4 +1,4 @@
-module github.com/franck/neolms_extractor
+module github.com/franckjhonatan/neolms_extractor
 
 go 1.21
 
